@@ -1,0 +1,12 @@
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\bin\Debug\net8.0\TDD Software.deps.json
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\bin\Debug\net8.0\TDD Software.dll
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\bin\Debug\net8.0\TDD Software.pdb
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.AssemblyInfoInputs.cache
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.AssemblyInfo.cs
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.csproj.CoreCompileInputs.cache
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.sourcelink.json
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.dll
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\refint\TDD Software.dll
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\TDD Software.pdb
+C:\Users\semig\Downloads\C# learning\TDD Software\TDD Software\obj\Debug\net8.0\ref\TDD Software.dll

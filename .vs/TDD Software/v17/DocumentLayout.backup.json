@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3900361-484C-4A2A-BC46-68099CF86E4E}|TDD_SoftwareTests\\TDD_SoftwareTests.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd_softwaretests\\sistemarrhhtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3900361-484C-4A2A-BC46-68099CF86E4E}|TDD_SoftwareTests\\TDD_SoftwareTests.csproj|solutionrelative:tdd_softwaretests\\sistemarrhhtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\servicios\\sistemarrhh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\servicios\\sistemarrhh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\repositorio\\empleadorepositorioenmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\repositorio\\empleadorepositorioenmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\repositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\repositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\datospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\datospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SistemaRRHHTests.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD_SoftwareTests\\SistemaRRHHTests.cs",
+              "RelativeDocumentMoniker": "TDD_SoftwareTests\\SistemaRRHHTests.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD_SoftwareTests\\SistemaRRHHTests.cs",
+              "RelativeToolTip": "TDD_SoftwareTests\\SistemaRRHHTests.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:06:00.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpleadoRepositorioEnMemoria.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs",
+              "RelativeToolTip": "TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:55:15.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\IEmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Repositorio\\IEmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\IEmpleadoRepositorio.cs",
+              "RelativeToolTip": "TDD Software\\Repositorio\\IEmpleadoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:52:38.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Empleado.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Domain\\Empleado.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Empleado.cs",
+              "RelativeToolTip": "TDD Software\\Domain\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:52:22.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Nomina.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Nomina.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Domain\\Nomina.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Nomina.cs",
+              "RelativeToolTip": "TDD Software\\Domain\\Nomina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:52:12.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatosPersonales.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\DatosPersonales.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Domain\\DatosPersonales.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\DatosPersonales.cs",
+              "RelativeToolTip": "TDD Software\\Domain\\DatosPersonales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:51:51.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Direccion.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Direccion.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Domain\\Direccion.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Direccion.cs",
+              "RelativeToolTip": "TDD Software\\Domain\\Direccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:51:37.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SistemaRRHH.cs",
+              "DocumentMoniker": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Servicios\\SistemaRRHH.cs",
+              "RelativeDocumentMoniker": "TDD Software\\Servicios\\SistemaRRHH.cs",
+              "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Servicios\\SistemaRRHH.cs",
+              "RelativeToolTip": "TDD Software\\Servicios\\SistemaRRHH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T02:08:16.149Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
