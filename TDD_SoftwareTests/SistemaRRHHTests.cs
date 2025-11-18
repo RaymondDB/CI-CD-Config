@@ -77,6 +77,8 @@ namespace TDD_Software.Tests
             Assert.Equal("juan@empresa.com", dp.Email);
         }
 
+
+        /*El gran cambio*/
         [Fact]
         public void VerNomina_retorna_nomina_del_empleado()
         {
