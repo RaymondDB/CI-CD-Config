@@ -3,36 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD_SoftwareTests\\SistemaRRHHTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD_SoftwareTests\\SistemaRRHHTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3900361-484C-4A2A-BC46-68099CF86E4E}|TDD_SoftwareTests\\TDD_SoftwareTests.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd_softwaretests\\sistemarrhhtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3900361-484C-4A2A-BC46-68099CF86E4E}|TDD_SoftwareTests\\TDD_SoftwareTests.csproj|solutionrelative:tdd_softwaretests\\sistemarrhhtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Repositorio\\EmpleadoRepositorioEnMemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\repositorio\\empleadorepositorioenmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\repositorio\\empleadorepositorioenmemoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Repositorio\\IEmpleadoRepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Repositorio\\IEmpleadoRepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\repositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\repositorio\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Domain\\Empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Domain\\Nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\nomina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\DatosPersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Domain\\DatosPersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\datospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\datospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Domain\\Direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Domain\\Direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\domain\\direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\domain\\direccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD Software\\Servicios\\SistemaRRHH.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TDD Software\\Servicios\\SistemaRRHH.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|c:\\users\\semig\\downloads\\c# learning\\tdd software\\tdd software\\servicios\\sistemarrhh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435C322C-CEE0-4F48-AFFD-27DC3743FB9D}|TDD Software\\TDD Software.csproj|solutionrelative:tdd software\\servicios\\sistemarrhh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -52,7 +52,7 @@
               "RelativeDocumentMoniker": "TDD_SoftwareTests\\SistemaRRHHTests.cs",
               "ToolTip": "C:\\Users\\semig\\Downloads\\C# learning\\TDD Software\\TDD_SoftwareTests\\SistemaRRHHTests.cs",
               "RelativeToolTip": "TDD_SoftwareTests\\SistemaRRHHTests.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwA8AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFEAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T03:06:00.308Z",
               "EditorCaption": ""
